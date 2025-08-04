@@ -1,8 +1,9 @@
 {
   "name": "spinal-models-ticket",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "spinal ticket model",
-  "main": "dist/SpinalTicket.js",
+  "main": "dist/index.js",
+  "typings": "declarations/index.d.ts",
   "scripts": {
     "build": "rm -rf dist && tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -14,20 +15,15 @@
   "keywords": [],
   "author": "spinalcom",
   "license": "spinalcom",
-  "types": "declarations",
   "bugs": {
     "url": "https://github.com/spinalcom/spinal-models-ticket/issues"
   },
   "homepage": "https://github.com/spinalcom/spinal-models-ticket#readme",
   "dependencies": {
-    "spinal-core-connectorjs": "git+https://github.com/spinalcom/spinal-core-connectorjs.git",
-    "spinal-core-connectorjs_type": "git+https://github.com/spinalcom/spinal-core-connectorjs_type.git"
+    "spinal-core-connectorjs": "git+https://github.com/spinalcom/spinal-core-connectorjs.git"
   },
   "devDependencies": {
-    "jsdoc-to-markdown": "^4.0.1",
-    "tslint": "^5.11.0",
-    "tslint-config-airbnb": "^5.11.1",
-    "typescript": "^3.2.2",
-    "@types/node": "^10.12.12"
+    "@types/node": "^24.2.0",
+    "axios": "^1.11.0"
   }
 }

@@ -23,9 +23,9 @@
  *  <http://resources.spinalcom.com/licenses.pdf>.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-const spinal_core_connectorjs_type_1 = require("spinal-core-connectorjs_type");
-const spinalCore = require('spinal-core-connectorjs');
-class SpinalLogTicket extends spinal_core_connectorjs_type_1.Model {
+exports.SpinalLogTicket = void 0;
+const spinal_core_connectorjs_1 = require("spinal-core-connectorjs");
+class SpinalLogTicket extends spinal_core_connectorjs_1.Model {
     constructor(log) {
         super();
         if (!!log) {
@@ -35,5 +35,5 @@ class SpinalLogTicket extends spinal_core_connectorjs_type_1.Model {
     }
 }
 exports.SpinalLogTicket = SpinalLogTicket;
-spinalCore.register_models(SpinalLogTicket);
+spinal_core_connectorjs_1.spinalCore.register_models(SpinalLogTicket);
 //# sourceMappingURL=SpinalLogTicket.js.map

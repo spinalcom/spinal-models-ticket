@@ -5,6 +5,7 @@
     "outDir": "dist",
     "declaration": true,
     "declarationDir": "./declarations",
+    "skipLibCheck": true,
     "sourceMap": true
   },
   "include": [

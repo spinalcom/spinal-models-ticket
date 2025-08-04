@@ -22,16 +22,12 @@
  *  <http://resources.spinalcom.com/licenses.pdf>.
  */
 
-import { Model } from 'spinal-core-connectorjs_type';
-
-const spinalCore = require('spinal-core-connectorjs');
-
 export interface SpinalProcess {
-  id? :string;
-  defaultStepId? :string;
-  name? :string;
-  color? :string;
-  type? :string;
+  id?: string;
+  defaultStepId?: string;
+  name?: string;
+  color?: string;
+  type?: string;
   [key: string]: any;
 }
 

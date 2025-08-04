@@ -22,10 +22,7 @@
  *  <http://resources.spinalcom.com/licenses.pdf>.
  */
 
-import { Model } from "spinal-core-connectorjs_type"
-
-
-const spinalCore = require('spinal-core-connectorjs');
+import { Model, spinalCore } from "spinal-core-connectorjs"
 
 export interface SpinalLogTicketInterface {
   id?: string;

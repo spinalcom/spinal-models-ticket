@@ -23,5 +23,4 @@
  *  <http://resources.spinalcom.com/licenses.pdf>.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-const spinalCore = require('spinal-core-connectorjs');
 //# sourceMappingURL=SpinalProcess.js.map

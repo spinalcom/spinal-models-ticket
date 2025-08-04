@@ -1,4 +1,4 @@
-import { Model } from "spinal-core-connectorjs_type";
+import { Model } from "spinal-core-connectorjs";
 export interface SpinalLogTicketInterface {
     id?: string;
     ticketId?: string;

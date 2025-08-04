@@ -22,9 +22,7 @@
  * <http://resources.spinalcom.com/licenses.pdf>.
  */
 
-import { SpinalLogTicket, SpinalLogTicketInterface } from './SpinalLogTicket'
-import { SpinalProcess } from './SpinalProcess'
-import { SpinalStep } from './SpinalStep'
-import { SpinalTicket, TicketInterface } from './SpinalTicket'
-
-export { SpinalLogTicket, SpinalLogTicketInterface, SpinalProcess, SpinalStep, SpinalTicket, TicketInterface };
+export * from './SpinalLogTicket'
+export * from './SpinalProcess'
+export * from './SpinalStep'
+export * from './SpinalTicket'
