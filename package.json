@@ -15,6 +15,9 @@
   "keywords": [],
   "author": "spinalcom",
   "license": "spinalcom",
+  "engines": {
+    "node": ">=24"
+  },
   "bugs": {
     "url": "https://github.com/spinalcom/spinal-models-ticket/issues"
   },
@@ -23,8 +26,7 @@
     "spinal-core-connectorjs": "git+https://github.com/spinalcom/spinal-core-connectorjs.git"
   },
   "devDependencies": {
-    "@types/node": "^24.2.0",
-    "axios": "^1.11.0",
-    "typescript": "^5.9.3"
+    "@types/node": "^24.19.4",
+    "typescript": "~6.0.3"
   }
 }
